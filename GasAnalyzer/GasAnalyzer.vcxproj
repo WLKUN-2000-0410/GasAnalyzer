@@ -1,0 +1,255 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="14.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{45339C19-084B-4F51-8874-DFC23303F3E8}</ProjectGuid>
+    <RootNamespace>GasAnalyzer</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0.20348.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v140</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v140</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v140</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v140</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <SDLCheck>true</SDLCheck>
+    </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <SDLCheck>true</SDLCheck>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <AdditionalIncludeDirectories>Include-opencv\include;Include-cal-fit\h;Include-MatLab\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>_CRT_SECURE_NO_WARNINGS;WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>Include-cal-fit\lib;Include-opencv\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>cal_fit.lib;opencv_world4120.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <AdditionalIncludeDirectories>D:\01_WLKUN_PROJECT_NEW_NEW_NEW\OpenCv\opencv\build\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <AdditionalLibraryDirectories>D:\01_WLKUN_PROJECT_NEW_NEW_NEW\OpenCv\opencv\build\x64\vc16\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>opencv_world490.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="CalibrationModule.cpp" />
+    <ClCompile Include="ConcentrationModel.cpp" />
+    <ClCompile Include="DataProcessor.cpp" />
+    <ClCompile Include="FileManager.cpp" />
+    <ClCompile Include="Include-MatLab\include\beads.cpp" />
+    <ClCompile Include="Include-MatLab\include\blockedSummation.cpp" />
+    <ClCompile Include="Include-MatLab\include\cal_baseline_chongda_data.cpp" />
+    <ClCompile Include="Include-MatLab\include\cal_baseline_chongda_initialize.cpp" />
+    <ClCompile Include="Include-MatLab\include\cal_baseline_chongda_rtwutil.cpp" />
+    <ClCompile Include="Include-MatLab\include\cal_baseline_chongda_terminate.cpp" />
+    <ClCompile Include="Include-MatLab\include\colon.cpp" />
+    <ClCompile Include="Include-MatLab\include\cs_ci_bundle.cpp" />
+    <ClCompile Include="Include-MatLab\include\cs_ri_bundle.cpp" />
+    <ClCompile Include="Include-MatLab\include\CXSparseAPI.cpp" />
+    <ClCompile Include="Include-MatLab\include\diff.cpp" />
+    <ClCompile Include="Include-MatLab\include\eml_rand_mt19937ar.cpp" />
+    <ClCompile Include="Include-MatLab\include\eml_rand_mt19937ar_stateful.cpp" />
+    <ClCompile Include="Include-MatLab\include\find.cpp" />
+    <ClCompile Include="Include-MatLab\include\fminsearch.cpp" />
+    <ClCompile Include="Include-MatLab\include\heapsort.cpp" />
+    <ClCompile Include="Include-MatLab\include\insertionsort.cpp" />
+    <ClCompile Include="Include-MatLab\include\introsort.cpp" />
+    <ClCompile Include="Include-MatLab\include\linspace.cpp" />
+    <ClCompile Include="Include-MatLab\include\makeCXSparseMatrix.cpp" />
+    <ClCompile Include="Include-MatLab\include\minOrMax.cpp" />
+    <ClCompile Include="Include-MatLab\include\mldivide.cpp" />
+    <ClCompile Include="Include-MatLab\include\Opt_fc.cpp" />
+    <ClCompile Include="Include-MatLab\include\peakfit1.cpp" />
+    <ClCompile Include="Include-MatLab\include\peakfit2.cpp" />
+    <ClCompile Include="Include-MatLab\include\polyfit.cpp" />
+    <ClCompile Include="Include-MatLab\include\qrsolve.cpp" />
+    <ClCompile Include="Include-MatLab\include\rand.cpp" />
+    <ClCompile Include="Include-MatLab\include\randn.cpp" />
+    <ClCompile Include="Include-MatLab\include\rtGetInf.cpp" />
+    <ClCompile Include="Include-MatLab\include\rtGetNaN.cpp" />
+    <ClCompile Include="Include-MatLab\include\rt_nonfinite.cpp" />
+    <ClCompile Include="Include-MatLab\include\solve_from_lu.cpp" />
+    <ClCompile Include="Include-MatLab\include\solve_from_qr.cpp" />
+    <ClCompile Include="Include-MatLab\include\sortIdx.cpp" />
+    <ClCompile Include="Include-MatLab\include\sparse.cpp" />
+    <ClCompile Include="Include-MatLab\include\sparse1.cpp" />
+    <ClCompile Include="Include-MatLab\include\spdiags.cpp" />
+    <ClCompile Include="Include-MatLab\include\SuiteSparse_config.c" />
+    <ClCompile Include="Include-MatLab\include\unpackCXStruct.cpp" />
+    <ClCompile Include="Include-MatLab\include\xnrm2.cpp" />
+    <ClCompile Include="Main03_TestManager.cpp" />
+    <ClCompile Include="Main04_TestManager_new.cpp" />
+    <ClCompile Include="Main06-CorrectLine.cpp" />
+    <ClCompile Include="Main07-DataProcess.cpp" />
+    <ClCompile Include="Main08-Opencv.cpp" />
+    <ClCompile Include="Main10.cpp" />
+    <ClCompile Include="Main11-calibration.cpp" />
+    <ClCompile Include="Main_Controller.cpp" />
+    <ClCompile Include="Main02_ByOpencv.cpp" />
+    <ClCompile Include="Main05_FileManager.cpp" />
+    <ClCompile Include="ModelFitter.cpp" />
+    <ClCompile Include="ModelManager.cpp" />
+    <ClCompile Include="PartialPressureModel.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="CalibrationModule.h" />
+    <ClInclude Include="ConcentrationModel.h" />
+    <ClInclude Include="DataProcessor.h" />
+    <ClInclude Include="FileManager.h" />
+    <ClInclude Include="IGasModel.h" />
+    <ClInclude Include="Include-MatLab\include\anonymous_function.h" />
+    <ClInclude Include="Include-MatLab\include\beads.h" />
+    <ClInclude Include="Include-MatLab\include\blockedSummation.h" />
+    <ClInclude Include="Include-MatLab\include\cal_baseline_chongda_data.h" />
+    <ClInclude Include="Include-MatLab\include\cal_baseline_chongda_initialize.h" />
+    <ClInclude Include="Include-MatLab\include\cal_baseline_chongda_internal_types.h" />
+    <ClInclude Include="Include-MatLab\include\cal_baseline_chongda_rtwutil.h" />
+    <ClInclude Include="Include-MatLab\include\cal_baseline_chongda_terminate.h" />
+    <ClInclude Include="Include-MatLab\include\cal_baseline_chongda_types.h" />
+    <ClInclude Include="Include-MatLab\include\coder_array.h" />
+    <ClInclude Include="Include-MatLab\include\coder_bounded_array.h" />
+    <ClInclude Include="Include-MatLab\include\coder_cs.h" />
+    <ClInclude Include="Include-MatLab\include\colon.h" />
+    <ClInclude Include="Include-MatLab\include\cs.h" />
+    <ClInclude Include="Include-MatLab\include\CXSparseAPI.h" />
+    <ClInclude Include="Include-MatLab\include\diff.h" />
+    <ClInclude Include="Include-MatLab\include\eml_rand_mt19937ar.h" />
+    <ClInclude Include="Include-MatLab\include\eml_rand_mt19937ar_stateful.h" />
+    <ClInclude Include="Include-MatLab\include\find.h" />
+    <ClInclude Include="Include-MatLab\include\fminsearch.h" />
+    <ClInclude Include="Include-MatLab\include\heapsort.h" />
+    <ClInclude Include="Include-MatLab\include\insertionsort.h" />
+    <ClInclude Include="Include-MatLab\include\introsort.h" />
+    <ClInclude Include="Include-MatLab\include\linspace.h" />
+    <ClInclude Include="Include-MatLab\include\main.h" />
+    <ClInclude Include="Include-MatLab\include\makeCXSparseMatrix.h" />
+    <ClInclude Include="Include-MatLab\include\minOrMax.h" />
+    <ClInclude Include="Include-MatLab\include\mldivide.h" />
+    <ClInclude Include="Include-MatLab\include\Opt_fc.h" />
+    <ClInclude Include="Include-MatLab\include\peakfit1.h" />
+    <ClInclude Include="Include-MatLab\include\peakfit2.h" />
+    <ClInclude Include="Include-MatLab\include\polyfit.h" />
+    <ClInclude Include="Include-MatLab\include\qrsolve.h" />
+    <ClInclude Include="Include-MatLab\include\rand.h" />
+    <ClInclude Include="Include-MatLab\include\randn.h" />
+    <ClInclude Include="Include-MatLab\include\rtGetInf.h" />
+    <ClInclude Include="Include-MatLab\include\rtGetNaN.h" />
+    <ClInclude Include="Include-MatLab\include\rtwtypes.h" />
+    <ClInclude Include="Include-MatLab\include\rt_nonfinite.h" />
+    <ClInclude Include="Include-MatLab\include\solve_from_lu.h" />
+    <ClInclude Include="Include-MatLab\include\solve_from_qr.h" />
+    <ClInclude Include="Include-MatLab\include\sortIdx.h" />
+    <ClInclude Include="Include-MatLab\include\sparse.h" />
+    <ClInclude Include="Include-MatLab\include\sparse1.h" />
+    <ClInclude Include="Include-MatLab\include\spdiags.h" />
+    <ClInclude Include="Include-MatLab\include\stack1.h" />
+    <ClInclude Include="Include-MatLab\include\SuiteSparse_config.h" />
+    <ClInclude Include="Include-MatLab\include\tmwtypes.h" />
+    <ClInclude Include="Include-MatLab\include\unpackCXStruct.h" />
+    <ClInclude Include="Include-MatLab\include\xnrm2.h" />
+    <ClInclude Include="ModelFitter.h" />
+    <ClInclude Include="ModelManager.h" />
+    <ClInclude Include="PartialPressureModel.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Include-MatLab\include\buildInfo.mat" />
+    <None Include="Include-MatLab\include\codedescriptor.dmr" />
+    <None Include="Include-MatLab\include\codeInfo.mat" />
+    <None Include="Include-MatLab\include\compileInfo.mat" />
+    <None Include="Include-MatLab\include\gcGuiReport.mat" />
+    <None Include="Include-MatLab\include\rtw_proj.tmw" />
+    <None Include="Include-MatLab\include\setup_msvc.bat" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

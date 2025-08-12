@@ -1,0 +1,410 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="00测试模块">
+      <UniqueIdentifier>{25b9ea8d-fe51-4507-995c-7c6868312d47}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01建模模块">
+      <UniqueIdentifier>{ea75abad-db0f-4a47-bb1f-167a7f13b14f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01建模模块\头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="01建模模块\源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="02数据处理模块">
+      <UniqueIdentifier>{063740cf-de15-4f0c-88c6-84d793431b4f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03文件模块">
+      <UniqueIdentifier>{8daa1975-fad7-4414-9212-a746042b344e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02数据处理模块\MatLab">
+      <UniqueIdentifier>{248df685-ea4d-4625-b8ea-28c08698ac4b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04校正模块">
+      <UniqueIdentifier>{a4fb9cf3-2522-4180-95d2-f51aee0fa806}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="ConcentrationModel.cpp">
+      <Filter>01建模模块\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="ModelFitter.cpp">
+      <Filter>01建模模块\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Main02_ByOpencv.cpp">
+      <Filter>00测试模块</Filter>
+    </ClCompile>
+    <ClCompile Include="Main_Controller.cpp">
+      <Filter>00测试模块</Filter>
+    </ClCompile>
+    <ClCompile Include="ModelManager.cpp">
+      <Filter>01建模模块\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Main03_TestManager.cpp">
+      <Filter>00测试模块</Filter>
+    </ClCompile>
+    <ClCompile Include="PartialPressureModel.cpp">
+      <Filter>01建模模块\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Main04_TestManager_new.cpp">
+      <Filter>00测试模块</Filter>
+    </ClCompile>
+    <ClCompile Include="FileManager.cpp">
+      <Filter>03文件模块</Filter>
+    </ClCompile>
+    <ClCompile Include="Main05_FileManager.cpp">
+      <Filter>00测试模块</Filter>
+    </ClCompile>
+    <ClCompile Include="DataProcessor.cpp">
+      <Filter>02数据处理模块</Filter>
+    </ClCompile>
+    <ClCompile Include="Main06-CorrectLine.cpp">
+      <Filter>00测试模块</Filter>
+    </ClCompile>
+    <ClCompile Include="Main07-DataProcess.cpp">
+      <Filter>00测试模块</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\beads.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\blockedSummation.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\cal_baseline_chongda_data.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\cal_baseline_chongda_initialize.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\cal_baseline_chongda_rtwutil.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\cal_baseline_chongda_terminate.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\colon.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\cs_ci_bundle.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\cs_ri_bundle.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\CXSparseAPI.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\diff.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\eml_rand_mt19937ar.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\eml_rand_mt19937ar_stateful.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\find.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\fminsearch.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\heapsort.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\insertionsort.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\introsort.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\linspace.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\makeCXSparseMatrix.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\minOrMax.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\mldivide.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\Opt_fc.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\peakfit1.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\peakfit2.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\polyfit.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\qrsolve.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\rand.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\randn.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\rt_nonfinite.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\rtGetInf.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\rtGetNaN.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\solve_from_lu.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\solve_from_qr.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\sortIdx.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\sparse.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\sparse1.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\spdiags.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\SuiteSparse_config.c">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\unpackCXStruct.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Include-MatLab\include\xnrm2.cpp">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClCompile>
+    <ClCompile Include="Main08-Opencv.cpp">
+      <Filter>00测试模块</Filter>
+    </ClCompile>
+    <ClCompile Include="Main10.cpp">
+      <Filter>00测试模块</Filter>
+    </ClCompile>
+    <ClCompile Include="CalibrationModule.cpp">
+      <Filter>04校正模块</Filter>
+    </ClCompile>
+    <ClCompile Include="Main11-calibration.cpp">
+      <Filter>00测试模块</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="IGasModel.h">
+      <Filter>01建模模块\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="ConcentrationModel.h">
+      <Filter>01建模模块\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="ModelFitter.h">
+      <Filter>01建模模块\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="ModelManager.h">
+      <Filter>01建模模块\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="PartialPressureModel.h">
+      <Filter>01建模模块\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="FileManager.h">
+      <Filter>03文件模块</Filter>
+    </ClInclude>
+    <ClInclude Include="DataProcessor.h">
+      <Filter>02数据处理模块</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\anonymous_function.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\beads.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\blockedSummation.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\cal_baseline_chongda_data.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\cal_baseline_chongda_initialize.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\cal_baseline_chongda_internal_types.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\cal_baseline_chongda_rtwutil.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\cal_baseline_chongda_terminate.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\cal_baseline_chongda_types.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\coder_array.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\coder_bounded_array.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\coder_cs.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\colon.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\cs.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\CXSparseAPI.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\diff.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\eml_rand_mt19937ar.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\eml_rand_mt19937ar_stateful.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\find.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\fminsearch.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\heapsort.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\insertionsort.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\introsort.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\linspace.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\main.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\makeCXSparseMatrix.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\minOrMax.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\mldivide.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\Opt_fc.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\peakfit1.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\peakfit2.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\polyfit.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\qrsolve.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\rand.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\randn.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\rt_nonfinite.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\rtGetInf.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\rtGetNaN.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\rtwtypes.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\solve_from_lu.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\solve_from_qr.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\sortIdx.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\sparse.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\sparse1.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\spdiags.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\stack1.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\SuiteSparse_config.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\tmwtypes.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\unpackCXStruct.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="Include-MatLab\include\xnrm2.h">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </ClInclude>
+    <ClInclude Include="CalibrationModule.h">
+      <Filter>04校正模块</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Include-MatLab\include\buildInfo.mat">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </None>
+    <None Include="Include-MatLab\include\codedescriptor.dmr">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </None>
+    <None Include="Include-MatLab\include\codeInfo.mat">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </None>
+    <None Include="Include-MatLab\include\compileInfo.mat">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </None>
+    <None Include="Include-MatLab\include\gcGuiReport.mat">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </None>
+    <None Include="Include-MatLab\include\rtw_proj.tmw">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </None>
+    <None Include="Include-MatLab\include\setup_msvc.bat">
+      <Filter>02数据处理模块\MatLab</Filter>
+    </None>
+  </ItemGroup>
+</Project>
